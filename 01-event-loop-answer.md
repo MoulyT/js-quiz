@@ -86,7 +86,7 @@ recursiveMicrotask();
 // - La cola de microtasks nunca se vacía
 // - El event loop nunca pasa al paso 3 (ejecutar macrotask)
 ```
-
+this line is a mistake
 ### Por qué esto congela el programa:
 
 ```
